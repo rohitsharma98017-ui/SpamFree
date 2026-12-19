@@ -1,4 +1,4 @@
-# Spam Email Detection: Introducing Linear Regression & Text Classification
+# Spam Email Detection: Introducing Linear  Regression & Text Classification
 
 A minimal, clean, and self-contained Machine Learning project in Python comparing **Linear Regression**, **Logistic Regression**, and **Multinomial Naive Bayes** for spam email classification.
 
