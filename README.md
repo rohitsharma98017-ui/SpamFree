@@ -36,7 +36,7 @@ jupyter notebook spam_detection.ipynb
 
 ## 📊 Dataset & Preprocessing
 
-- **Dataset**: Standard [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,572 messages: 4,825 Ham, 747 Spam).
+ - **Dataset**: Standard [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,572 messages: 4,825 Ham, 747 Spam).
 - **Auto-Download & Caching**: Auto-downloads on first run and caches locally to `sms_spam_data.csv`. Includes a built-in offline fallback dataset.
 - **Cleaning**: Lowercasing, punctuation/number stripping via regex `re.sub(r'[^a-z\s]', ' ', text)`, and whitespace normalization.
 - **Split**: 80/20 Stratified train/test split (`random_state=42`) preserving class ratios (86.6% Ham / 13.4% Spam).
