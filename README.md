@@ -10,7 +10,7 @@ This project is a clean, practical Machine Learning study that explores why **Li
 
 ---
 
-## 🚀 Quickstart
+## 🚀  Quickstart
 
 ### 1. Requirements
 - Python 3.9+
